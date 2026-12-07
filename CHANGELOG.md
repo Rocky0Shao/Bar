@@ -37,3 +37,9 @@ the following form: YYYY.0M.0D.
 ### Added
 
 - added the `BankAccountSecondary` to implement the declared methods in `BankAccount` interafce
+
+## 2026.12.07 3:42pm
+
+### Added
+
+- added the `BankAccount1` file to implement the kernal and  standared stuff from the standard component
