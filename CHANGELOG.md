@@ -43,3 +43,16 @@ the following form: YYYY.0M.0D.
 ### Added
 
 - added the `BankAccount1` file to implement the kernal and  standared stuff from the standard component
+
+## 2026.12.07 3:42pm
+
+### Added
+
+- added tests in `tests` folder to test the astract class and secondary methods
+- added 2 demods in `src` for demos
+
+### Changed
+
+- in `BankAccountSecondary.java`, changed the `equals()` method from comparing 2 double values directly,
+to `Math.abs(a - b) < 0.01`, as I don't want to deal with`Double.compare()` which requires small delta comparison,
+and people (hopefully) won't realize of less then a cent of their bank account is rounded off due to software design

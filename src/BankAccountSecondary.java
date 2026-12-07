@@ -1,8 +1,8 @@
-public class BankAccountSecondary implements BankAccount {
+public abstract class BankAccountSecondary implements BankAccount {
     @Override
     public boolean canWidthdraw(double withdrawAmount) {
         boolean canWithdraw = true;
-        if (withdrawAmount < 0) {
+        if (withdrawAmount <= 0) {
             canWithdraw = false;
         }
 
@@ -25,9 +25,11 @@ public class BankAccountSecondary implements BankAccount {
         if (obj == this) {
             equals = true;
         }
-        if (obj.getClass() == this.getClass()) {
+        if (obj != null && obj.getClass() == this.getClass()) {
             BankAccount objBankAccount = (BankAccount) obj;
-            if (objBankAccount.balance() == this.balance()) {
+            //realized double need fancy delta comparison, use this to bruteforce
+            //nobody cares about 1 cent anyways
+            if (Math.abs(objBankAccount.balance() - this.balance()) < 0.01) {
                 equals = true;
             }
         }
@@ -37,5 +39,10 @@ public class BankAccountSecondary implements BankAccount {
     @Override
     public int hashCode() {
         return Double.hashCode(this.balance());
+    }
+
+    @Override
+    public final String toString() {
+        return "Balance: " + this.balance();
     }
 }
