@@ -18,6 +18,16 @@ the following form: YYYY.0M.0D.
 
 ### Added
 
-- Changed project scope to make a simple bank account model
 - added a prototype file at `src\BankAccountProto.java`
 - finished `02` part of the `doc`
+
+### Changed
+
+- Changed project scope to make a simple bank account model
+
+## 2026.12.07 11.03 am
+
+### Added
+
+- added the BankAccountKernal and the BankAccount interface
+- added the methods in each interface (deposit, widthdraw, tranfer, canTransfer)
