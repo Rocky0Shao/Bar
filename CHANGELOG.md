@@ -13,3 +13,11 @@ the following form: YYYY.0M.0D.
 - Designed a `Roman Numeral` component
 - Designed a `Map` component
 - Designed a `Matrix` component
+
+## 2026.12.07
+
+### Added
+
+- Changed project scope to make a simple bank account model
+- added a prototype file at `src\BankAccountProto.java`
+- finished `02` part of the `doc`

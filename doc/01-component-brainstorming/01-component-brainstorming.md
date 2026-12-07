@@ -230,58 +230,70 @@ will likely refine your design to make your implementation easier to use.
   - **Additional Considerations** (*note*: "I don't know" is an acceptable
     answer for each of the following questions):
     - Would this component be mutable? Answer and explain:
-      - Yes. I
+      - Yes. The internal states are integers to hold value, and string to hold romen numeral type
     - Would this component rely on any internal classes (e.g., `Map.Pair`)?
       Answer and explain:
-      - <!-- TODO: provide an argument then delete this comment -->
+      - Yes. internal maps will map Romen Digits to integer values.
     - Would this component need any enums or constants (e.g.,
       `Program.Instruction`)? Answer and explain:
-      - <!-- TODO: provide an argument then delete this comment -->
+      - No.
     - Can you implement your secondary methods using your kernel methods?
       Answer, explain, and give at least one example:
-      - <!-- TODO: provide an argument then delete this comment -->
+      - Yes. For the "add" and "subtract" method, the Romen Number will add/subtract in base-10, then re-generate the Romen String that represents the number.
 
-- Component Design #2: <!-- TODO: give component a name then delete this comment -->
+- Component Design #2: Graph
   - **Description**:
-    - <!-- TODO: describe your component then delete this comment -->
+    - Drawing inspration from foundations 1, I can make a graph component. The graph will store verticies and connection type (unidirectional/bidirectional), and even the distance between the verticies (how long the edge is)
   - **Kernel Methods**:
-    - <!-- TODO: list kernel methods then delete this comment -->
+    - add_verticie()
+    - add_edge()
+    - remove_vertice()
+    - remove_edge()
+    - neighbors()
+    - edges()
   - **Secondary Methods**:
-    - <!-- TODO: list secondary methods then delete this comment -->
+    - is_euclidian()
+    - is_hamiltonian()
+    - is_bipartide()
   - **Additional Considerations** (*note*: "I don't know" is an acceptable
     answer for each of the following questions):
     - Would this component be mutable? Answer and explain:
-      - <!-- TODO: provide an argument then delete this comment -->
+      - Yes, as the internal verticies/edges could be changed
     - Would this component rely on any internal classes (e.g., `Map.Pair`)?
       Answer and explain:
-      - <!-- TODO: provide an argument then delete this comment -->
+      - Yes, it will use the map component to mimic adjacency list
     - Would this component need any enums or constants (e.g.,
       `Program.Instruction`)? Answer and explain:
-      - <!-- TODO: provide an argument then delete this comment -->
+      - No, as the verticies/edges are self-contained
     - Can you implement your secondary methods using your kernel methods?
       Answer, explain, and give at least one example:
-      - <!-- TODO: provide an argument then delete this comment -->
+      - Yes. Based on foudnatoin 1, to tell if a graph is euclidian, hamiltonian or bipartide, there are list traverse methods available to use.
 
-- Component Design #3: <!-- TODO: give component a name then delete this comment -->
+- Component Design #3: Matrix
   - **Description**:
-    - <!-- TODO: describe your component then delete this comment -->
+    - Matrix componnet, recalled from linear algebra
   - **Kernel Methods**:
-    - <!-- TODO: list kernel methods then delete this comment -->
+    - get_number(row_idx, col_idx)
+    - change_number(row_idx, col_idx)
+    - resize(row_idx, col_idx)
   - **Secondary Methods**:
-    - <!-- TODO: list secondary methods then delete this comment -->
+    - .multiply(Matrix)
+    - .transpose()
+    - .add(Matrix)
+    - .subtract(Matrix)
   - **Additional Considerations** (*note*: "I don't know" is an acceptable
     answer for each of the following questions):
     - Would this component be mutable? Answer and explain:
-      - <!-- TODO: provide an argument then delete this comment -->
+      - mutable, as each internal number in the matrix could be changed
     - Would this component rely on any internal classes (e.g., `Map.Pair`)?
       Answer and explain:
-      - <!-- TODO: provide an argument then delete this comment -->
+      - Yes, it will be a sequence of sequence (2d array mimic)
     - Would this component need any enums or constants (e.g.,
       `Program.Instruction`)? Answer and explain:
-      - <!-- TODO: provide an argument then delete this comment -->
+      - No, as each elemnt in the sequence is just a number
     - Can you implement your secondary methods using your kernel methods?
       Answer, explain, and give at least one example:
-      - <!-- TODO: provide an argument then delete this comment -->
+      - yes, as add/sub/mult/tranpose could all be done using element-wise operation between the matrixies, and could be done using the 'get_number()' and 'change_number' methods
 
 ## Post-Assignment
 
