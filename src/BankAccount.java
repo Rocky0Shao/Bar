@@ -8,7 +8,7 @@ public interface BankAccount extends BankAccountKernal {
      * @return if widhdrwaAmount is positive, and the balance affords the
      *         widthdrwa
      */
-    boolean canWdithdraw(double widthdrawAmount);
+    boolean canWidthdraw(double widthdrawAmount);
 
     /**
      * this method move money from one account to the other

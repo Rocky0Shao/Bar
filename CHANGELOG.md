@@ -31,3 +31,9 @@ the following form: YYYY.0M.0D.
 
 - added the BankAccountKernal and the BankAccount interface
 - added the methods in each interface (deposit, widthdraw, tranfer, canTransfer)
+
+## 2026.12.07 3:10pm
+
+### Added
+
+- added the `BankAccountSecondary` to implement the declared methods in `BankAccount` interafce
