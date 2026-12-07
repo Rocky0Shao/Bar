@@ -1,3 +1,5 @@
+package components.BankAccount;
+
 public class BankAccountProto {
     private double balance = 0.0;
 

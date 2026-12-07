@@ -1,3 +1,5 @@
+package components.BankAccount;
+
 import components.standard.Standard;
 
 /**
@@ -29,7 +31,7 @@ public interface BankAccountKernal extends Standard<BankAccount> {
 
     /**
      * this return how much money left in the bank
-     * 
+     *
      * @return how much money in bank
      */
     double balance();

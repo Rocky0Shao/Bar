@@ -1,3 +1,6 @@
+import components.BankAccount.BankAccount;
+import components.BankAccount.BankAccount1;
+
 public class TransferMoneyDemo {
     public static void main(String[] args) {
         //you have 1k deposit to checking

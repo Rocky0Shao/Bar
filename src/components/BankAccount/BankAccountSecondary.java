@@ -1,3 +1,5 @@
+package components.BankAccount;
+
 public abstract class BankAccountSecondary implements BankAccount {
     @Override
     public boolean canWidthdraw(double withdrawAmount) {

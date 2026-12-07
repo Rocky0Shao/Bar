@@ -2,6 +2,9 @@ import static org.junit.Assert.assertEquals;
 
 import org.junit.Test;
 
+import components.BankAccount.BankAccount;
+import components.BankAccount.BankAccount1;
+
 public class BankAccount1Test {
 
     @Test

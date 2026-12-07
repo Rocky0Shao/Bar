@@ -307,18 +307,33 @@ Take some time to fill them out honestly.
 > complete the portfolio project, how much better (or worse) do you think you
 > understand software development and why?
 
-<!-- TODO: discuss -->
+```
+I think i do understnand SWE more, mostly on the conceptual side of why we nest layers of interface/abstract classes and do all the javadoc/testing.
+
+One thing I'm worries is the limited exposure to existing software libraries. Not speaking of "real life" programming, but just from some clubs, lots of sw rely on existing libraries/codebase, which wasn't the case in this simple project.
+```
 
 > Also, did the portfolio project surface any gaps in your own knowledge of
 > software development. If so, what are those gaps and how did you address them?
 
-<!-- TODO: discuss -->
+```
+I never understood the separation of kernal, abstract class ,and secondary before, but now i think i know them better.
+```
 
 > Finally, as a part of completing the portfolio project, to what extent has
 > your perspective of software development changed, if at all? In other words,
 > is software development something you still enjoy? If not, why not?
 
-<!-- TODO: discuss -->
+```
+How my perspective changed: well, testing is still the most gear grinding part. AIs, please automate testing (if you guys are not already doing this, which i doubt)
+
+is SWE something i still enjoy? depends on what I'm writting.
+I like writting code from wazoo that translate a math formula into code, and optimize the code to fit constraints.
+
+I feel less passoinate of gluing library APIs together and abstraction hell
+
+I definately don't like testing
+```
 
 > One of the challenges of completing the portfolio project is picking up a lot
 > of skills on your own. Some of these skills are, of course, software skills.
@@ -326,25 +341,36 @@ Take some time to fill them out honestly.
 > this process. Therefore, the first question is what skills did you pick up
 > through this process?
 
-<!-- TODO: discuss -->
+```
+Reading linting errors more carefully.
+write test cases.
+```
 
 > The follow-up question is: could you rephrase these skills you picked up
 > as bullet points that you could put on a resume? Try it below.
 
-<!-- TODO: discuss -->
+```
+capture defects in productoin ready codebase
+perform throughtesting and capture potential downfalls in early testing stage, saving the company x amount of time and y amount of dollars
+```
 
 > Next, how has working on this project affected your career trajectory?
 > In other words, do you now hate the topic you picked? Or, are you even more
 > interested in it? Both outcomes are valuable to your personal development.
 
-<!-- TODO: discuss -->
+```
+I did bank account becuase it seemed like a low hanging fruid (corporate wording) to followw trhough this project in finals hell. but now yes i do not like banking already.
+```
 
 > Finally, consider the skills you've picked up and your current career
 > trajectory. What are some things you could do to continue on your
 > career trajectory? Also, who are some mentors you could contact to help
 > you stay on your path?
 
-<!-- TODO: discuss -->
+```
+things i could do: learn how to think without relying on AI
+mentors: people already working / friends i made along the way
+```
 
 ### Changelog
 

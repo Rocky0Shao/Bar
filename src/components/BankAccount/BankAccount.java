@@ -1,3 +1,5 @@
+package components.BankAccount;
+
 public interface BankAccount extends BankAccountKernal {
 
     /**
